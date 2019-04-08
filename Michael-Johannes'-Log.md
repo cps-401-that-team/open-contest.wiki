@@ -4,3 +4,6 @@
 |-----|-----|-----|
 |3/31|Setup/cloning|0.5|
 |4/4|Fix create contest bug, get familiar with code, start Config. Probl. Info Blocks|1.5 hrs|
+|4/7|Cont. familiarizing with code, finish Configure Problem Info Blocks|2.5|
+
+## Total Hours: 4.5
