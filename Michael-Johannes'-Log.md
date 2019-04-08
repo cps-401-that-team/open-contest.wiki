@@ -7,4 +7,4 @@
 |4/7|Cont. familiarizing with code, finish Configure Problem Info Blocks|3.5|
 |4/8|Tweak Configure Problem Info Blocks solution, start Judge Review Queue|0.67|
 
-## Total Hours: 5.5
+## Total Hours: 6.17
