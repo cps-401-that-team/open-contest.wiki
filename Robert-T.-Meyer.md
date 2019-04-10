@@ -8,7 +8,7 @@ Date|Time|Notes|Issue
 4/8 | 1h  |Finished Issue. | Correct Log Report #15
 4/8 | 1h  |Started Issue. | Detailed Contest Report #14
 4/8 | 2h 30m  |Finished Issue. | Detailed Contest Report #14
-4/8 | 2h 30m  |Finished Issue. | Detailed Contest Report #14
-*Total* | 10h 15m | *Total*
+4/9 | 1h 30m  |Finished Issue. | Test With Custom Input #11
+*Total* | 11h 45m | *Total*
 
 
