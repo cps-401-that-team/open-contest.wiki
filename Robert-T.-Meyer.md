@@ -9,6 +9,8 @@ Date|Time|Notes|Issue
 4/8 | 1h  |Started Issue. | Detailed Contest Report #14
 4/8 | 2h 30m  |Finished Issue. | Detailed Contest Report #14
 4/9 | 1h 30m  |Finished Issue. | Test With Custom Input #11
-*Total* | 11h 45m | *Total*
+4/10 | 2h  |Finished Issue. |Download Contestant Submission #4
+
+*Total* | 13h 45m | *Total*
 
 
