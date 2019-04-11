@@ -6,5 +6,6 @@
 |4/4|Fix create contest bug, get familiar with code, start Config. Probl. Info Blocks|1.5 hrs|
 |4/7|Cont. familiarizing with code, finish Configure Problem Info Blocks|3.5|
 |4/8|Tweak Configure Problem Info Blocks solution, start Judge Review Queue|2.67|
+|4/9|Cont. Judge Review Queue|2|
 
-## Total Hours: 8.17
+## Total Hours: 10.17
