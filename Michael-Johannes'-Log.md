@@ -10,5 +10,6 @@
 |4/10|Cont. Judge Review Queue, work on concurrency, override, popup window, etc|1.5|
 |4/11|Finish Judge Review Queue, Start and Finish Support Large Output|5|
 |4/13|Merge branches with master, resolve merge conflicts/bugs|1|
+|4/14|Debug, merge, resolve conflicts, etc.|1|
 
-## Total Hours: 17.67
+## Total Hours: 18.67
