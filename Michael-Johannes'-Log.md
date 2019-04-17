@@ -12,5 +12,6 @@
 |4/13|Merge branches with master, resolve merge conflicts/bugs|1|
 |4/14|Debug, merge, resolve conflicts, etc.|1|
 |4/15|Debug contestant 'pending' bug, merge, push|0.5|
+|4/16|Debug add test data|0.75|
 
-## Total Hours: 19.17
+## Total Hours: 19.92
