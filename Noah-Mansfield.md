@@ -35,3 +35,4 @@
     <td class="tg-0lax">fixed bugs</td>
   </tr>
 </table>
+total time: 16.5 hours
